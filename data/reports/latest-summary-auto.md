@@ -1,19 +1,19 @@
 # 自动情报快报
 
-生成时间：2026-11-28T12:47:35.965707+08:00
+生成时间：2026-11-29T11:48:54.276544+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 重点关注：$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents
-- Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10
-- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
+- 重点关注：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
+- Show HN: Pippin – Message your agents from any device
+- GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims
 
 ## 关键洞察
-- $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Show HN: Pippin – Message your agents from any device 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -45,46 +45,18 @@
 - 继续跟踪 embedded 的国内外同轨发布、生态采用与真实交付反馈。
 
 ## 重点主线
-- $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents：$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10：Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Show HN: Pippin – Message your agents from any device：Show HN: Pippin – Message your agents from any device 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims：GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
-- vllm-project/vllm：verified / low / 已持续 233 天 / 1 source(s) | repo | 5 related context
-- langchain-ai/langgraph：rising / low / 已持续 233 天 / 1 source(s) | repo | 5 related context
-- ollama/ollama：rising / low / 已持续 233 天 / 1 source(s) | repo | 5 related context
-- alibaba/MNN：rising / low / 已持续 233 天 / 1 source(s) | repo | 5 related context
-- tenstorrent/tt-metal：rising / low / 已持续 233 天 / 1 source(s) | repo | 5 related context
+- vllm-project/vllm：verified / low / 已持续 234 天 / 1 source(s) | repo | 5 related context
+- ollama/ollama：rising / low / 已持续 234 天 / 1 source(s) | repo | 5 related context
+- langchain-ai/langgraph：rising / low / 已持续 234 天 / 1 source(s) | repo | 5 related context
+- tenstorrent/tt-metal：rising / low / 已持续 234 天 / 1 source(s) | repo | 5 related context
+- alibaba/MNN：rising / low / 已持续 234 天 / 1 source(s) | repo | 5 related context
 
 ## 重点主题分析
-### $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：rising
-- 风险等级：medium
-- 交叉印证：1 source(s) | paper | 5 direct support
-- 链接：https://arxiv.org/abs/2611.34920v1
-
-- 佐证：official | Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon | https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
-- 佐证：paper | AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators | https://arxiv.org/abs/2611.26073v2
-- 佐证：paper | How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches | https://arxiv.org/abs/2611.34875v1
-
-### Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：new
-- 风险等级：medium
-- 交叉印证：1 source(s) | community | 3 direct support | 2 related context
-- 链接：https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/
-
-- 佐证：official | Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000 | https://huggingface.co/blog/inkling-2-mini-inference-hillclimb
-- 佐证：official | Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA | https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/
-- 佐证：official | Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup | https://huggingface.co/blog/inkling2mini
-
 ### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
@@ -99,8 +71,30 @@
 - 佐证：official | Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA | https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/
 - 佐证：official | NVIDIA JetPack 7.2.1 Adds Agentic Video Skills and T3000 Emulation | https://developer.nvidia.com/blog/nvidia-jetpack-7-2-1-adds-agentic-video-skills-and-t3000-emulation/
 
+### Show HN: Pippin – Message your agents from any device
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：Show HN: Pippin – Message your agents from any device 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：new
+- 风险等级：medium
+- 交叉印证：1 source(s) | community | 5 related context
+- 链接：https://pippin.chat
+
+### GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：new
+- 风险等级：medium
+- 交叉印证：1 source(s) | community | 1 direct support | 4 related context
+- 链接：https://malspark.com/blog/malicious-gguf-models-hugging-face/
+
+- 佐证：official | Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents | https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/
+
 ## 短期推演
-- 观察：$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
+- 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
 - 结论：本轮预测阶段已回退（无AI分析），结论基于规则模式匹配。启用 DeepSeek API 可获得更精准预测。
 
 ## 局限性
