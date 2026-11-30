@@ -1,19 +1,19 @@
 # 自动情报快报
 
-生成时间：2026-11-29T11:48:54.276544+08:00
+生成时间：2026-11-30T12:17:41.036062+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 重点关注：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
-- Show HN: Pippin – Message your agents from any device
-- GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims
+- 重点关注：Google Antigravity ACP using "custom-agent" consumes 4x quota per token
+- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
+- vllm-project/vllm
 
 ## 关键洞察
-- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Show HN: Pippin – Message your agents from any device 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Google Antigravity ACP using "custom-agent" consumes 4x quota per token 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -25,15 +25,15 @@
 
 ### 海外高亮信号
 - embedded：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor（来源：nvidia-embedded）
-- frontier-ai：$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents（来源：arxiv-cs-ai）
 - embedded：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster（来源：renesas-blog）
 - compute-infra：Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max（来源：arm-news）
 - compute-infra：Arm expands Arm Flexible Access and Arm Total Access portfolios with new Arm Cortex-M42 to accelerate edge AI innovation（来源：arm-news）
+- compute-infra：Microsoft Azure Cobalt 200 VMs reach general availability, bringing Arm-powered performance to cloud and agentic AI workloads（来源：arm-news）
 
 ### 赛道快照
 - compute-infra：国内 共建RISC-V生态，算能获双项荣誉；海外 Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max。
 - embedded：国内 瑞芯微 × 面壁智能：完成 MiniCPM5 2B Day 0 原生适配，加速端侧 Agent 产业落地！；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
-- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents。
+- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 Formally verifying agent-written full-stack web apps with PDD Kit。
 
 ### 同轨对照
 - embedded：国内 瑞芯微 × 面壁智能：完成 MiniCPM5 2B Day 0 原生适配，加速端侧 Agent 产业落地！；海外 Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster。
@@ -45,56 +45,56 @@
 - 继续跟踪 embedded 的国内外同轨发布、生态采用与真实交付反馈。
 
 ## 重点主线
-- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Show HN: Pippin – Message your agents from any device：Show HN: Pippin – Message your agents from any device 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims：GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Google Antigravity ACP using "custom-agent" consumes 4x quota per token：Google Antigravity ACP using "custom-agent" consumes 4x quota per token 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- vllm-project/vllm：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
-- vllm-project/vllm：verified / low / 已持续 234 天 / 1 source(s) | repo | 5 related context
-- ollama/ollama：rising / low / 已持续 234 天 / 1 source(s) | repo | 5 related context
-- langchain-ai/langgraph：rising / low / 已持续 234 天 / 1 source(s) | repo | 5 related context
-- tenstorrent/tt-metal：rising / low / 已持续 234 天 / 1 source(s) | repo | 5 related context
-- alibaba/MNN：rising / low / 已持续 234 天 / 1 source(s) | repo | 5 related context
+- vllm-project/vllm：verified / low / 已持续 235 天 / 1 source(s) | repo | 5 related context
+- ollama/ollama：rising / low / 已持续 235 天 / 1 source(s) | repo | 5 related context
+- langchain-ai/langgraph：rising / low / 已持续 235 天 / 1 source(s) | repo | 5 related context
+- tenstorrent/tt-metal：rising / low / 已持续 235 天 / 1 source(s) | repo | 5 related context
+- pytorch/executorch：rising / low / 已持续 235 天 / 1 source(s) | repo | 5 related context
 
 ## 重点主题分析
-### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
+### Google Antigravity ACP using "custom-agent" consumes 4x quota per token
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：rising
-- 风险等级：medium
-- 交叉印证：1 source(s) | official | 5 direct support
-- 链接：https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor/
-
-- 佐证：official | Frontier Reasoning Reaches the Edge: How to Deploy and Optimize Models on NVIDIA Jetson | https://developer.nvidia.com/blog/frontier-reasoning-reaches-the-edge-how-to-deploy-and-optimize-models-on-nvidia-jetson/
-- 佐证：official | Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA | https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/
-- 佐证：official | NVIDIA JetPack 7.2.1 Adds Agentic Video Skills and T3000 Emulation | https://developer.nvidia.com/blog/nvidia-jetpack-7-2-1-adds-agentic-video-skills-and-t3000-emulation/
-
-### Show HN: Pippin – Message your agents from any device
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Show HN: Pippin – Message your agents from any device 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：new
-- 风险等级：medium
-- 交叉印证：1 source(s) | community | 5 related context
-- 链接：https://pippin.chat
-
-### GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：Google Antigravity ACP using "custom-agent" consumes 4x quota per token 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
 - 生命周期：new
 - 风险等级：medium
 - 交叉印证：1 source(s) | community | 1 direct support | 4 related context
-- 链接：https://malspark.com/blog/malicious-gguf-models-hugging-face/
+- 链接：https://github.com/google-antigravity/antigravity-cli/issues/1890
 
-- 佐证：official | Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents | https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/
+- 佐证：repo | anthropics/claude-cookbooks | https://github.com/anthropics/claude-cookbooks
+
+### Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
+- 主领域：ai-x-electronics
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：rising
+- 风险等级：medium
+- 交叉印证：1 source(s) | official | 5 direct support
+- 链接：https://www.renesas.com/en/blogs/collaboration-deployment-how-renesas-and-canonical-help-you-ship-secure-edge-ai-faster
+
+- 佐证：official | How Achieve More Power Less Space GAN | https://www.renesas.com/en/blogs/how-achieve-more-power-less-space-gan
+- 佐证：official | How Knowledge Distillation Brings AI Industrial Edge Devices | https://www.renesas.com/en/blogs/how-knowledge-distillation-brings-ai-industrial-edge-devices
+- 佐证：official | How Simplify Complex Industrial Equipment Design | https://www.renesas.com/en/blogs/how-simplify-complex-industrial-equipment-design
+
+### vllm-project/vllm
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：verified
+- 风险等级：low
+- 交叉印证：1 source(s) | repo | 5 related context
+- 链接：https://github.com/vllm-project/vllm
 
 ## 短期推演
-- 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
+- 观察：Google Antigravity ACP using "custom-agent" consumes 4x quota per token 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
 - 结论：本轮预测阶段已回退（无AI分析），结论基于规则模式匹配。启用 DeepSeek API 可获得更精准预测。
 
 ## 局限性
