@@ -1,18 +1,18 @@
 # 自动情报快报
 
-生成时间：2026-12-03T02:20:03.197436+08:00
+生成时间：2026-12-04T06:11:22.575013+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
 - 重点关注：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
-- TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient
+- Agent harnesses need their eBPF
 - Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
 
 ## 关键洞察
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Agent harnesses need their eBPF 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
@@ -33,7 +33,7 @@
 ### 赛道快照
 - compute-infra：国内 共建RISC-V生态，算能获双项荣誉；海外 Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max。
 - embedded：国内 瑞芯微 × 面壁智能：完成 MiniCPM5 2B Day 0 原生适配，加速端侧 Agent 产业落地！；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
-- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 Characterizing Latent Reasoning Dynamics in LLMs。
+- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 Formally verifying agent-written full-stack web apps with PDD Kit。
 
 ### 同轨对照
 - embedded：国内 瑞芯微 × 面壁智能：完成 MiniCPM5 2B Day 0 原生适配，加速端侧 Agent 产业落地！；海外 Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster。
@@ -46,15 +46,15 @@
 
 ## 重点主线
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient：TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Agent harnesses need their eBPF：Agent harnesses need their eBPF 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
-- vllm-project/vllm：verified / low / 已持续 237 天 / 1 source(s) | repo | 1 direct support | 4 related context
+- vllm-project/vllm：verified / low / 已持续 237 天 / 1 source(s) | repo | 5 related context
 - ollama/ollama：rising / low / 已持续 237 天 / 1 source(s) | repo | 5 related context
 - langchain-ai/langgraph：rising / low / 已持续 237 天 / 1 source(s) | repo | 5 related context
 - alibaba/MNN：rising / low / 已持续 237 天 / 1 source(s) | repo | 5 related context
-- tenstorrent/tt-metal：rising / low / 已持续 237 天 / 1 source(s) | repo | 5 related context
+- pytorch/executorch：rising / low / 已持续 237 天 / 1 source(s) | repo | 5 related context
 
 ## 重点主题分析
 ### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
@@ -64,26 +64,26 @@
 - 置信度：low
 - 生命周期：rising
 - 风险等级：medium
-- 交叉印证：1 source(s) | official | 5 direct support
+- 交叉印证：1 source(s) | official | 4 direct support | 1 related context
 - 链接：https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor/
 
 - 佐证：official | Frontier Reasoning Reaches the Edge: How to Deploy and Optimize Models on NVIDIA Jetson | https://developer.nvidia.com/blog/frontier-reasoning-reaches-the-edge-how-to-deploy-and-optimize-models-on-nvidia-jetson/
 - 佐证：official | Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA | https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/
-- 佐证：official | Post-Train NVIDIA Cosmos 3 Edge for On-Device Robot Control | https://developer.nvidia.com/blog/post-train-nvidia-cosmos-3-edge-for-on-device-robot-control/
+- 佐证：official | Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max | https://newsroom.arm.com/news/google-expands-ai-infrastructure-on-arm-with-tpu-8i-max
 
-### TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient
+### Agent harnesses need their eBPF
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：Agent harnesses need their eBPF 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
-- 生命周期：rising
+- 生命周期：new
 - 风险等级：medium
-- 交叉印证：1 source(s) | official | 5 direct support
-- 链接：https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/
+- 交叉印证：1 source(s) | community | 5 direct support
+- 链接：https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
 
-- 佐证：official | From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence | https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/
-- 佐证：official | Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents | https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/
-- 佐证：official | Flint-interactive: A language for creating interactive data visualizations | https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations/
+- 佐证：official | Microsoft Azure Cobalt 200 VMs reach general availability, bringing Arm-powered performance to cloud and agentic AI workloads | https://newsroom.arm.com/news/arm-microsoft-azure-cobalt-200
+- 佐证：official | Building a Bluetooth ESL System with ESP32: From Device Association to PAwR Group Control | https://developer.espressif.com/blog/2026/12/ble-esl-profile/
+- 佐证：official | Designing a fail-safe watering controller with ESP-IDF | https://developer.espressif.com/blog/2026/12/fail-safe-watering-controller-esp-idf/
 
 ### Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
 - 主领域：ai-x-electronics
