@@ -1,19 +1,19 @@
 # 自动情报快报
 
-生成时间：2026-12-04T19:37:57.244536+08:00
+生成时间：2026-12-05T12:28:11.171314+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
 - 重点关注：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
-- vllm-project/vllm
-- Honeypots that hack the hacking agent back
+- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
+- C64 3D first person game written in assembly by an LLM
 
 ## 关键洞察
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Honeypots that hack the hacking agent back 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- C64 3D first person game written in assembly by an LLM 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -46,15 +46,15 @@
 
 ## 重点主线
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- vllm-project/vllm：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Honeypots that hack the hacking agent back：Honeypots that hack the hacking agent back 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- C64 3D first person game written in assembly by an LLM：C64 3D first person game written in assembly by an LLM 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
-- vllm-project/vllm：verified / low / 已持续 238 天 / 1 source(s) | repo | 1 direct support | 4 related context
-- langchain-ai/langgraph：rising / low / 已持续 238 天 / 1 source(s) | repo | 5 related context
-- ollama/ollama：rising / low / 已持续 238 天 / 1 source(s) | repo | 5 related context
-- pytorch/executorch：rising / low / 已持续 238 天 / 1 source(s) | repo | 5 related context
-- alibaba/MNN：rising / low / 已持续 238 天 / 1 source(s) | repo | 5 related context
+- vllm-project/vllm：verified / low / 已持续 239 天 / 1 source(s) | repo | 1 direct support | 4 related context
+- langchain-ai/langgraph：rising / low / 已持续 239 天 / 1 source(s) | repo | 5 related context
+- ollama/ollama：rising / low / 已持续 239 天 / 1 source(s) | repo | 5 related context
+- pytorch/executorch：rising / low / 已持续 239 天 / 1 source(s) | repo | 5 related context
+- alibaba/MNN：rising / low / 已持续 239 天 / 1 source(s) | repo | 5 related context
 
 ## 重点主题分析
 ### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
@@ -71,30 +71,32 @@
 - 佐证：official | Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA | https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/
 - 佐证：official | Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max | https://newsroom.arm.com/news/google-expands-ai-infrastructure-on-arm-with-tpu-8i-max
 
-### vllm-project/vllm
-- 主领域：ai-llm-agent
+### Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
+- 主领域：ai-x-electronics
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
-- 生命周期：verified
-- 风险等级：low
-- 交叉印证：1 source(s) | repo | 1 direct support | 4 related context
-- 链接：https://github.com/vllm-project/vllm
+- 生命周期：rising
+- 风险等级：medium
+- 交叉印证：1 source(s) | official | 5 direct support
+- 链接：https://www.renesas.com/en/blogs/collaboration-deployment-how-renesas-and-canonical-help-you-ship-secure-edge-ai-faster
 
-- 佐证：paper | LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration | https://arxiv.org/abs/2612.06318v1
+- 佐证：official | How Achieve More Power Less Space GAN | https://www.renesas.com/en/blogs/how-achieve-more-power-less-space-gan
+- 佐证：official | How Knowledge Distillation Brings AI Industrial Edge Devices | https://www.renesas.com/en/blogs/how-knowledge-distillation-brings-ai-industrial-edge-devices
+- 佐证：official | How Simplify Complex Industrial Equipment Design | https://www.renesas.com/en/blogs/how-simplify-complex-industrial-equipment-design
 
-### Honeypots that hack the hacking agent back
+### C64 3D first person game written in assembly by an LLM
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Honeypots that hack the hacking agent back 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：C64 3D first person game written in assembly by an LLM 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
 - 生命周期：new
 - 风险等级：medium
 - 交叉印证：1 source(s) | community | 2 direct support | 3 related context
-- 链接：https://github.com/NebuSec/ArtexPot
+- 链接：https://github.com/needlestack/lest-c64
 
-- 佐证：repo | mem0ai/mem0 | https://github.com/mem0ai/mem0
-- 佐证：paper | LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration | https://arxiv.org/abs/2612.06318v1
+- 佐证：official | Formally verifying agent-written full-stack web apps with PDD Kit | https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/
+- 佐证：paper | RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos | https://arxiv.org/abs/2612.06297v1
 
 ## 短期推演
 - 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
