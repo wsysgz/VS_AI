@@ -1,62 +1,80 @@
 # 自动情报快报
 
-生成时间：2026-12-05T12:28:11.171314+08:00
+生成时间：2026-12-06T12:00:50.706556+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 重点关注：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
-- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
-- C64 3D first person game written in assembly by an LLM
+- 重点关注：Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
+- Claude Coke: Would Al agents buy cocaine from the dark web?
+- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
 
 ## 关键洞察
+- Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Claude Coke: Would Al agents buy cocaine from the dark web? 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- C64 3D first person game written in assembly by an LLM 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
-- embedded：Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone（来源：espressif-blog）
-- embedded：瑞芯微 × 面壁智能：完成 MiniCPM5 2B Day 0 原生适配，加速端侧 Agent 产业落地！（来源：rockchip-news）
-- embedded：瑞芯微机器人智能巡检方案｜端侧Agent与自主导航，构建巡检新范式！（来源：rockchip-news）
-- frontier-ai：Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay（来源：zhipu-news）
-- frontier-ai：GLM-PC 基座模型，CogAgent-9B 开源（来源：zhipu-news）
+- 暂无
 
 ### 海外高亮信号
 - embedded：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor（来源：nvidia-embedded）
-- embedded：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster（来源：renesas-blog）
 - compute-infra：Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max（来源：arm-news）
 - compute-infra：Arm expands Arm Flexible Access and Arm Total Access portfolios with new Arm Cortex-M42 to accelerate edge AI innovation（来源：arm-news）
 - compute-infra：Microsoft Azure Cobalt 200 VMs reach general availability, bringing Arm-powered performance to cloud and agentic AI workloads（来源：arm-news）
+- embedded：STM32N6: la nostra NPU proprietaria nel più potente STM32, per inaugurare una nuova era del computing（来源：st-blog）
 
 ### 赛道快照
-- compute-infra：国内 共建RISC-V生态，算能获双项荣誉；海外 Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max。
-- embedded：国内 Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
-- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 Agentic Geometric Perception。
-
-### 同轨对照
-- embedded：国内 Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
-
-### 覆盖缺口
 - 暂无
 
+### 同轨对照
+- 暂无
+
+### 覆盖缺口
+- compute-infra：仅看到海外信号，需补齐国内来源。
+- embedded：仅看到海外信号，需补齐国内来源。
+- frontier-ai：仅看到海外信号，需补齐国内来源。
+
 ### 观察点
-- 继续跟踪 embedded 的国内外同轨发布、生态采用与真实交付反馈。
+- 优先补齐单侧覆盖赛道的对侧来源，再做趋势判断。
 
 ## 重点主线
+- Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters：Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Claude Coke: Would Al agents buy cocaine from the dark web?：Claude Coke: Would Al agents buy cocaine from the dark web? 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- C64 3D first person game written in assembly by an LLM：C64 3D first person game written in assembly by an LLM 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
-- vllm-project/vllm：verified / low / 已持续 239 天 / 1 source(s) | repo | 1 direct support | 4 related context
-- langchain-ai/langgraph：rising / low / 已持续 239 天 / 1 source(s) | repo | 5 related context
-- ollama/ollama：rising / low / 已持续 239 天 / 1 source(s) | repo | 5 related context
-- pytorch/executorch：rising / low / 已持续 239 天 / 1 source(s) | repo | 5 related context
-- alibaba/MNN：rising / low / 已持续 239 天 / 1 source(s) | repo | 5 related context
+- vllm-project/vllm：verified / low / 已持续 240 天 / 1 source(s) | repo | 1 direct support | 4 related context
+- ollama/ollama：rising / low / 已持续 240 天 / 1 source(s) | repo | 5 related context
+- langchain-ai/langgraph：rising / low / 已持续 240 天 / 1 source(s) | repo | 5 related context
+- alibaba/MNN：rising / low / 已持续 240 天 / 1 source(s) | repo | 5 related context
+- tenstorrent/tt-metal：rising / low / 已持续 240 天 / 1 source(s) | repo | 5 related context
 
 ## 重点主题分析
+### Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：new
+- 风险等级：high
+- 交叉印证：1 source(s) | community | 5 related context
+- 链接：https://d20bench.com
+
+### Claude Coke: Would Al agents buy cocaine from the dark web?
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：Claude Coke: Would Al agents buy cocaine from the dark web? 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：new
+- 风险等级：medium
+- 交叉印证：1 source(s) | community | 1 direct support | 4 related context
+- 链接：https://ghollbeck.github.io/claude-coke-blog/
+
+- 佐证：repo | anthropics/claude-cookbooks | https://github.com/anthropics/claude-cookbooks
+
 ### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
@@ -71,35 +89,8 @@
 - 佐证：official | Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA | https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/
 - 佐证：official | Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max | https://newsroom.arm.com/news/google-expands-ai-infrastructure-on-arm-with-tpu-8i-max
 
-### Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
-- 主领域：ai-x-electronics
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：rising
-- 风险等级：medium
-- 交叉印证：1 source(s) | official | 5 direct support
-- 链接：https://www.renesas.com/en/blogs/collaboration-deployment-how-renesas-and-canonical-help-you-ship-secure-edge-ai-faster
-
-- 佐证：official | How Achieve More Power Less Space GAN | https://www.renesas.com/en/blogs/how-achieve-more-power-less-space-gan
-- 佐证：official | How Knowledge Distillation Brings AI Industrial Edge Devices | https://www.renesas.com/en/blogs/how-knowledge-distillation-brings-ai-industrial-edge-devices
-- 佐证：official | How Simplify Complex Industrial Equipment Design | https://www.renesas.com/en/blogs/how-simplify-complex-industrial-equipment-design
-
-### C64 3D first person game written in assembly by an LLM
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：C64 3D first person game written in assembly by an LLM 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：new
-- 风险等级：medium
-- 交叉印证：1 source(s) | community | 2 direct support | 3 related context
-- 链接：https://github.com/needlestack/lest-c64
-
-- 佐证：official | Formally verifying agent-written full-stack web apps with PDD Kit | https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/
-- 佐证：paper | RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos | https://arxiv.org/abs/2612.06297v1
-
 ## 短期推演
-- 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
+- 观察：Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
 - 结论：本轮预测阶段已回退（无AI分析），结论基于规则模式匹配。启用 DeepSeek API 可获得更精准预测。
 
 ## 局限性
