@@ -1,17 +1,17 @@
 # AI / 大模型 / Agent
 
-生成时间：2026-12-08T16:15:07.407321+08:00
+生成时间：2026-12-09T15:44:40.604243+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 本领域当前命中 151 个主题。
+- 本领域当前命中 156 个主题。
 
 ## 关键洞察
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Show HN: Minimail – A Gmail client for multiple accounts and AI agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -34,7 +34,7 @@
 
 ## 重点主线
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents：Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad：Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
 - 暂无
@@ -54,32 +54,32 @@
 - 佐证：official | Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA | https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/
 - 佐证：official | Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max | https://newsroom.arm.com/news/google-expands-ai-infrastructure-on-arm-with-tpu-8i-max
 
-### Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents
+### Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
-- 生命周期：rising
+- 生命周期：new
 - 风险等级：medium
-- 交叉印证：1 source(s) | official | 5 direct support
-- 链接：https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/
+- 交叉印证：1 source(s) | community | 1 direct support | 4 related context
+- 链接：https://web.eecs.umich.edu/~paulgrub/essay.html
 
-- 佐证：official | From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence | https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/
-- 佐证：official | TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient | https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/
-- 佐证：official | Flint-interactive: A language for creating interactive data visualizations | https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations/
+- 佐证：official | Formally verifying agent-written full-stack web apps with PDD Kit | https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/
 
-### vllm-project/vllm
+### Show HN: Minimail – A Gmail client for multiple accounts and AI agents
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：Show HN: Minimail – A Gmail client for multiple accounts and AI agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
-- 生命周期：verified
-- 风险等级：low
-- 交叉印证：1 source(s) | repo | 5 related context
-- 链接：https://github.com/vllm-project/vllm
+- 生命周期：new
+- 风险等级：medium
+- 交叉印证：1 source(s) | community | 1 direct support | 4 related context
+- 链接：https://github.com/riseandignite/minimail
+
+- 佐证：paper | Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation | https://arxiv.org/abs/2612.13678v1
 
 ## 短期推演
-- 观察：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
+- 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
 - 结论：本轮预测阶段已回退（无AI分析），结论基于规则模式匹配。启用 DeepSeek API 可获得更精准预测。
 
 ## 局限性
