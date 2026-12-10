@@ -1,19 +1,19 @@
 # 自动情报快报
 
-生成时间：2026-12-09T15:44:40.604243+08:00
+生成时间：2026-12-10T19:20:36.730295+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 重点关注：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
-- Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
-- Show HN: Minimail – A Gmail client for multiple accounts and AI agents
+- 重点关注：Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents
+- TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient
+- vllm-project/vllm
 
 ## 关键洞察
-- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Show HN: Minimail – A Gmail client for multiple accounts and AI agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -33,7 +33,7 @@
 ### 赛道快照
 - compute-infra：国内 共建RISC-V生态，算能获双项荣誉；海外 Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max。
 - embedded：国内 Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
-- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent。
+- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim。
 
 ### 同轨对照
 - embedded：国内 Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
@@ -45,58 +45,60 @@
 - 继续跟踪 embedded 的国内外同轨发布、生态采用与真实交付反馈。
 
 ## 重点主线
-- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad：Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Show HN: Minimail – A Gmail client for multiple accounts and AI agents：Show HN: Minimail – A Gmail client for multiple accounts and AI agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents：Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient：TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- vllm-project/vllm：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
-- vllm-project/vllm：verified / low / 已持续 243 天 / 1 source(s) | repo | 1 direct support | 4 related context
-- langchain-ai/langgraph：rising / low / 已持续 243 天 / 1 source(s) | repo | 5 related context
-- ollama/ollama：rising / low / 已持续 243 天 / 1 source(s) | repo | 5 related context
-- alibaba/MNN：rising / low / 已持续 243 天 / 1 source(s) | repo | 5 related context
-- pytorch/executorch：rising / low / 已持续 243 天 / 1 source(s) | repo | 5 related context
+- vllm-project/vllm：verified / low / 已持续 244 天 / 1 source(s) | repo | 1 direct support | 4 related context
+- langchain-ai/langgraph：rising / low / 已持续 244 天 / 1 source(s) | repo | 5 related context
+- ollama/ollama：rising / low / 已持续 244 天 / 1 source(s) | repo | 5 related context
+- alibaba/MNN：rising / low / 已持续 244 天 / 1 source(s) | repo | 5 related context
+- tenstorrent/tt-metal：rising / low / 已持续 244 天 / 1 source(s) | repo | 5 related context
 
 ## 重点主题分析
-### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
+### Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
 - 生命周期：rising
 - 风险等级：medium
 - 交叉印证：1 source(s) | official | 5 direct support
-- 链接：https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor/
+- 链接：https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/
 
-- 佐证：official | Frontier Reasoning Reaches the Edge: How to Deploy and Optimize Models on NVIDIA Jetson | https://developer.nvidia.com/blog/frontier-reasoning-reaches-the-edge-how-to-deploy-and-optimize-models-on-nvidia-jetson/
-- 佐证：official | Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA | https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/
-- 佐证：official | Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max | https://newsroom.arm.com/news/google-expands-ai-infrastructure-on-arm-with-tpu-8i-max
+- 佐证：official | From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence | https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/
+- 佐证：official | TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient | https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/
+- 佐证：official | Flint-interactive: A language for creating interactive data visualizations | https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations/
 
-### Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
+### TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
-- 生命周期：new
+- 生命周期：rising
 - 风险等级：medium
-- 交叉印证：1 source(s) | community | 1 direct support | 4 related context
-- 链接：https://web.eecs.umich.edu/~paulgrub/essay.html
+- 交叉印证：1 source(s) | official | 5 direct support
+- 链接：https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/
 
-- 佐证：official | Formally verifying agent-written full-stack web apps with PDD Kit | https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/
+- 佐证：official | From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence | https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/
+- 佐证：official | Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents | https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/
+- 佐证：official | Flint-interactive: A language for creating interactive data visualizations | https://www.microsoft.com/en-us/research/blog/flint-interactive-a-language-for-creating-interactive-data-visualizations/
 
-### Show HN: Minimail – A Gmail client for multiple accounts and AI agents
+### vllm-project/vllm
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Show HN: Minimail – A Gmail client for multiple accounts and AI agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
-- 生命周期：new
-- 风险等级：medium
-- 交叉印证：1 source(s) | community | 1 direct support | 4 related context
-- 链接：https://github.com/riseandignite/minimail
+- 生命周期：verified
+- 风险等级：low
+- 交叉印证：1 source(s) | repo | 1 direct support | 4 related context
+- 链接：https://github.com/vllm-project/vllm
 
-- 佐证：paper | Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation | https://arxiv.org/abs/2612.13678v1
+- 佐证：paper | AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim | https://arxiv.org/abs/2612.15487v1
 
 ## 短期推演
-- 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
+- 观察：Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
 - 结论：本轮预测阶段已回退（无AI分析），结论基于规则模式匹配。启用 DeepSeek API 可获得更精准预测。
 
 ## 局限性
