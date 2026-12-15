@@ -1,19 +1,19 @@
 # 自动情报快报
 
-生成时间：2026-12-14T18:48:31.110327+08:00
+生成时间：2026-12-16T00:52:27.283254+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 重点关注：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
-- vllm-project/vllm
-- AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors
+- 重点关注：Gemini Agent
+- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
+- Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets
 
 ## 关键洞察
-- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Gemini Agent 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -25,15 +25,15 @@
 
 ### 海外高亮信号
 - embedded：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor（来源：nvidia-embedded）
-- frontier-ai：A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies（来源：arxiv-cs-ai）
 - embedded：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster（来源：renesas-blog）
 - compute-infra：Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max（来源：arm-news）
 - compute-infra：Arm expands Arm Flexible Access and Arm Total Access portfolios with new Arm Cortex-M42 to accelerate edge AI innovation（来源：arm-news）
+- compute-infra：Microsoft Azure Cobalt 200 VMs reach general availability, bringing Arm-powered performance to cloud and agentic AI workloads（来源：arm-news）
 
 ### 赛道快照
 - compute-infra：国内 RISC-V+TPU双擎驱动，推动产业应用｜算能亮相2026 RISC-V产业发展大会；海外 Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max。
 - embedded：国内 Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
-- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies。
+- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots。
 
 ### 同轨对照
 - embedded：国内 Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
@@ -45,56 +45,54 @@
 - 继续跟踪 embedded 的国内外同轨发布、生态采用与真实交付反馈。
 
 ## 重点主线
-- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- vllm-project/vllm：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors：AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Gemini Agent：Gemini Agent 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets：Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
-- vllm-project/vllm：verified / low / 已持续 248 天 / 1 source(s) | repo | 5 related context
-- ollama/ollama：rising / low / 已持续 248 天 / 1 source(s) | repo | 5 related context
-- langchain-ai/langgraph：rising / low / 已持续 248 天 / 1 source(s) | repo | 5 related context
-- pytorch/executorch：rising / low / 已持续 248 天 / 1 source(s) | repo | 5 related context
-- alibaba/MNN：rising / low / 已持续 248 天 / 1 source(s) | repo | 5 related context
+- vllm-project/vllm：verified / low / 已持续 249 天 / 1 source(s) | repo | 5 related context
+- ollama/ollama：rising / low / 已持续 249 天 / 1 source(s) | repo | 5 related context
+- langchain-ai/langgraph：rising / low / 已持续 249 天 / 1 source(s) | repo | 5 related context
+- pytorch/executorch：rising / low / 已持续 249 天 / 1 source(s) | repo | 5 related context
+- alibaba/MNN：rising / low / 已持续 249 天 / 1 source(s) | repo | 5 related context
 
 ## 重点主题分析
-### Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
-- 主领域：ai-x-electronics
+### Gemini Agent
+- 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：Gemini Agent 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：new
+- 风险等级：medium
+- 交叉印证：1 source(s) | community | 2 related context
+- 链接：https://gemini.google/overview/agent/
+
+### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
 - 生命周期：rising
 - 风险等级：medium
 - 交叉印证：1 source(s) | official | 5 direct support
-- 链接：https://www.renesas.com/en/blogs/collaboration-deployment-how-renesas-and-canonical-help-you-ship-secure-edge-ai-faster
+- 链接：https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor/
 
-- 佐证：official | How Achieve More Power Less Space GAN | https://www.renesas.com/en/blogs/how-achieve-more-power-less-space-gan
-- 佐证：official | How Knowledge Distillation Brings AI Industrial Edge Devices | https://www.renesas.com/en/blogs/how-knowledge-distillation-brings-ai-industrial-edge-devices
-- 佐证：official | How Simplify Complex Industrial Equipment Design | https://www.renesas.com/en/blogs/how-simplify-complex-industrial-equipment-design
+- 佐证：official | Frontier Reasoning Reaches the Edge: How to Deploy and Optimize Models on NVIDIA Jetson | https://developer.nvidia.com/blog/frontier-reasoning-reaches-the-edge-how-to-deploy-and-optimize-models-on-nvidia-jetson/
+- 佐证：official | Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA | https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/
+- 佐证：official | Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max | https://newsroom.arm.com/news/google-expands-ai-infrastructure-on-arm-with-tpu-8i-max
 
-### vllm-project/vllm
+### Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：verified
-- 风险等级：low
-- 交叉印证：1 source(s) | repo | 5 related context
-- 链接：https://github.com/vllm-project/vllm
-
-### AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
 - 生命周期：new
 - 风险等级：medium
-- 交叉印证：1 source(s) | community | 1 direct support | 4 related context
-- 链接：https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/
-
-- 佐证：paper | PLAMI: Efficient Robot Agents for Long-Horizon Manipulation | https://arxiv.org/abs/2612.19034v1
+- 交叉印证：1 source(s) | community | 3 related context
+- 链接：https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/
 
 ## 短期推演
-- 观察：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
+- 观察：Gemini Agent 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
 - 结论：本轮预测阶段已回退（无AI分析），结论基于规则模式匹配。启用 DeepSeek API 可获得更精准预测。
 
 ## 局限性
