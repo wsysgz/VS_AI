@@ -1,17 +1,17 @@
 # AI / 大模型 / Agent
 
-生成时间：2026-12-20T09:59:21.569744+08:00
+生成时间：2026-12-21T10:10:12.663060+08:00
 
 ## 一句话判断
-本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/1中置信）。
+本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 本领域当前命中 153 个主题。
+- 本领域当前命中 154 个主题。
 
 ## 关键洞察
+- OpenAI halts AI experiment after agents begin pursuing own goals 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Linux in the Land of LLMs [video] 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -33,13 +33,39 @@
 - 暂无
 
 ## 重点主线
-- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Linux in the Land of LLMs [video]：Linux in the Land of LLMs [video] 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- OpenAI halts AI experiment after agents begin pursuing own goals：OpenAI halts AI experiment after agents begin pursuing own goals 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- vllm-project/vllm：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
 - 暂无
 
 ## 重点主题分析
+### OpenAI halts AI experiment after agents begin pursuing own goals
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：OpenAI halts AI experiment after agents begin pursuing own goals 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：new
+- 风险等级：medium
+- 交叉印证：1 source(s) | community | 5 direct support
+- 链接：https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/
+
+- 佐证：official | AI’s next bottleneck isn’t compute: it’s moving data | https://www.qualcomm.com/news/onq/2026/12/ai-data-movement-co-packaged-optics
+- 佐证：official | Building a Bluetooth ESL System with ESP32: From Device Association to PAwR Group Control | https://developer.espressif.com/blog/2026/12/ble-esl-profile/
+- 佐证：official | Building an IEC 60730 Class B safety controller on ESP32-C5 | https://developer.espressif.com/blog/2026/12/esp32c5-iec60730-class-b-safety-controller/
+
+### vllm-project/vllm
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：verified
+- 风险等级：low
+- 交叉印证：1 source(s) | repo | 1 direct support | 4 related context
+- 链接：https://github.com/vllm-project/vllm
+
+- 佐证：paper | FIRE: Failure-Informed REcovery Post-Training for Real-Time Visual Combat | https://arxiv.org/abs/2612.29995v1
+
 ### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
@@ -54,32 +80,8 @@
 - 佐证：official | Build Your Next AI Project Using Open Models on NVIDIA Jetson | https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
 - 佐证：official | Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max | https://newsroom.arm.com/news/google-expands-ai-infrastructure-on-arm-with-tpu-8i-max
 
-### Linux in the Land of LLMs [video]
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Linux in the Land of LLMs [video] 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：rising
-- 风险等级：medium
-- 交叉印证：1 source(s) | community | 5 related context
-- 链接：https://www.youtube.com/watch?v=YGoV73qx12c
-
-### FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：rising
-- 风险等级：medium
-- 交叉印证：1 source(s) | paper | 5 direct support
-- 链接：https://arxiv.org/abs/2612.29424v1
-
-- 佐证：paper | Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring | https://arxiv.org/abs/2612.29444v1
-- 佐证：paper | Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation | https://arxiv.org/abs/2612.29410v1
-- 佐证：paper | Executable annotations of SAE features | https://arxiv.org/abs/2612.29416v1
-
 ## 短期推演
-- 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
+- 观察：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
 - 结论：本轮预测阶段已回退（无AI分析），结论基于规则模式匹配。启用 DeepSeek API 可获得更精准预测。
 
 ## 局限性
