@@ -1,19 +1,19 @@
 # 自动情报快报
 
-生成时间：2026-12-22T12:05:14.062690+08:00
+生成时间：2026-12-23T11:28:23.511418+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
 - 重点关注：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
-- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
-- Upload your agent logs to accelerate open-source LLM research
+- vllm-project/vllm
+- TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient
 
 ## 关键洞察
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Upload your agent logs to accelerate open-source LLM research 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -33,7 +33,7 @@
 ### 赛道快照
 - compute-infra：国内 RISC-V+TPU双擎驱动，推动产业应用｜算能亮相2026 RISC-V产业发展大会；海外 Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max。
 - embedded：国内 Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
-- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 A Graded Delegation Architecture for Agentic Commerce。
+- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 Broken Promises: Agent Abuse in the ERC-8004 Ecosystem。
 
 ### 同轨对照
 - embedded：国内 Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
@@ -46,15 +46,15 @@
 
 ## 重点主线
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Upload your agent logs to accelerate open-source LLM research：Upload your agent logs to accelerate open-source LLM research 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- vllm-project/vllm：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient：TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
-- vllm-project/vllm：verified / low / 已持续 255 天 / 1 source(s) | repo | 5 related context
-- ollama/ollama：rising / low / 已持续 255 天 / 1 source(s) | repo | 5 related context
-- langchain-ai/langgraph：rising / low / 已持续 255 天 / 1 source(s) | repo | 5 related context
-- tenstorrent/tt-metal：rising / low / 已持续 255 天 / 1 source(s) | repo | 5 related context
-- alibaba/MNN：rising / low / 已持续 255 天 / 1 source(s) | repo | 5 related context
+- vllm-project/vllm：verified / low / 已持续 256 天 / 1 source(s) | repo | 5 related context
+- ollama/ollama：rising / low / 已持续 256 天 / 1 source(s) | repo | 5 related context
+- langchain-ai/langgraph：rising / low / 已持续 256 天 / 1 source(s) | repo | 5 related context
+- tenstorrent/tt-metal：rising / low / 已持续 256 天 / 1 source(s) | repo | 5 related context
+- pytorch/executorch：rising / low / 已持续 256 天 / 1 source(s) | repo | 5 related context
 
 ## 重点主题分析
 ### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
@@ -71,33 +71,29 @@
 - 佐证：official | Build Your Next AI Project Using Open Models on NVIDIA Jetson | https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
 - 佐证：official | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 
-### Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
-- 主领域：ai-x-electronics
+### vllm-project/vllm
+- 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：verified
+- 风险等级：low
+- 交叉印证：1 source(s) | repo | 5 related context
+- 链接：https://github.com/vllm-project/vllm
+
+### TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
 - 生命周期：rising
 - 风险等级：medium
 - 交叉印证：1 source(s) | official | 5 direct support
-- 链接：https://www.renesas.com/en/blogs/collaboration-deployment-how-renesas-and-canonical-help-you-ship-secure-edge-ai-faster
+- 链接：https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/
 
-- 佐证：official | How Achieve More Power Less Space GAN | https://www.renesas.com/en/blogs/how-achieve-more-power-less-space-gan
-- 佐证：official | How Knowledge Distillation Brings AI Industrial Edge Devices | https://www.renesas.com/en/blogs/how-knowledge-distillation-brings-ai-industrial-edge-devices
-- 佐证：official | How Simplify Complex Industrial Equipment Design | https://www.renesas.com/en/blogs/how-simplify-complex-industrial-equipment-design
-
-### Upload your agent logs to accelerate open-source LLM research
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Upload your agent logs to accelerate open-source LLM research 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：new
-- 风险等级：medium
-- 交叉印证：1 source(s) | community | 5 direct support
-- 链接：https://commontraces.org/
-
-- 佐证：official | Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine | https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/
-- 佐证：official | TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient | https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/
-- 佐证：official | Arm and Anthropic join forces to connect AI agents to the physical world | https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard
+- 佐证：official | Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents | https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/
+- 佐证：official | Research Shaping the Future of AI: Microsoft at NeurIPS 2026 | https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/
+- 佐证：official | Small model edits can remove AI refusal behavior, but a training-based defense persists | https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/
 
 ## 短期推演
 - 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
