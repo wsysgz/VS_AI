@@ -1,17 +1,17 @@
 # AI / 大模型 / Agent
 
-生成时间：2026-12-23T11:28:23.511418+08:00
+生成时间：2026-12-24T11:24:01.249969+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 本领域当前命中 149 个主题。
+- 本领域当前命中 155 个主题。
 
 ## 关键洞察
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -34,7 +34,7 @@
 
 ## 重点主线
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- vllm-project/vllm：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB：Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
 - 暂无
@@ -54,29 +54,33 @@
 - 佐证：official | Build Your Next AI Project Using Open Models on NVIDIA Jetson | https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
 - 佐证：official | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 
-### vllm-project/vllm
+### Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
-- 生命周期：verified
-- 风险等级：low
-- 交叉印证：1 source(s) | repo | 5 related context
-- 链接：https://github.com/vllm-project/vllm
-
-### TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：rising
+- 生命周期：new
 - 风险等级：medium
-- 交叉印证：1 source(s) | official | 5 direct support
-- 链接：https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/
+- 交叉印证：1 source(s) | community | 4 direct support | 1 related context
+- 链接：https://github.com/erfanzar/inferrex
 
-- 佐证：official | Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents | https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/
-- 佐证：official | Research Shaping the Future of AI: Microsoft at NeurIPS 2026 | https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/
-- 佐证：official | Small model edits can remove AI refusal behavior, but a training-based defense persists | https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/
+- 佐证：repo | alibaba/MNN | https://github.com/alibaba/MNN
+- 佐证：repo | ollama/ollama | https://github.com/ollama/ollama
+- 佐证：repo | tenstorrent/tt-metal | https://github.com/tenstorrent/tt-metal
+
+### OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：new
+- 风险等级：medium
+- 交叉印证：1 source(s) | paper | 5 direct support
+- 链接：https://arxiv.org/abs/2612.38824v1
+
+- 佐证：paper | The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses | https://arxiv.org/abs/2612.38860v1
+- 佐证：paper | DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models | https://arxiv.org/abs/2612.30417v2
+- 佐证：paper | Learning to Prune: Lifted DFAs for Automated Temporal Planning (Extended Version) | https://arxiv.org/abs/2612.17144v2
 
 ## 短期推演
 - 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
