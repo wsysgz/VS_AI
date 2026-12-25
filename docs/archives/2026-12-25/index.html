@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026.12.25 | VS_AI</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23081018%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%227%22 fill=%22%2343d1bf%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #081018;
+    --panel: #101a24;
+    --panel-strong: #142231;
+    --panel-soft: #0c1620;
+    --ink: #edf4f7;
+    --muted: #9fb0bd;
+    --line: rgba(181, 200, 211, 0.18);
+    --accent: #43d1bf;
+    --accent-soft: rgba(67, 209, 191, 0.12);
+    --blue: #8fb8ff;
+    --amber: #e9b56f;
+    --danger: #f08d8d;
+    --shadow: 0 18px 50px rgba(0, 0, 0, 0.26);
+    font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: linear-gradient(180deg, #071019 0%, #0a121b 58%, #071019 100%);
+  }
+  a { color: inherit; }
+  .site-shell { max-width: 1240px; margin: 0 auto; padding: 0 20px 48px; }
+  .topbar {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 16px;
+    align-items: center;
+    padding: 16px 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .brand-mark {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: var(--accent);
+    box-shadow: 0 0 18px rgba(67, 209, 191, 0.5);
+  }
+  .nav-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .nav-links a:hover { color: var(--ink); }
+  .workbench {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(320px, 0.65fr);
+    gap: 16px;
+    align-items: stretch;
+  }
+  .panel,
+  .section,
+  .stat,
+  .signal,
+  .article-card,
+  .archive-card,
+  .summary-card,
+  .topic-card,
+  .comparison-card,
+  .comparison-list,
+  .search-hit {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: rgba(16, 26, 36, 0.88);
+    box-shadow: var(--shadow);
+  }
+  .panel { padding: 22px; }
+  .section { margin-top: 16px; padding: 22px; }
+  .section-title {
+    margin: 0 0 14px;
+    font-size: 22px;
+    line-height: 1.35;
+  }
+  .page-title {
+    margin: 0;
+    font-size: 34px;
+    line-height: 1.18;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .subtle { color: var(--muted); }
+  .lead {
+    margin: 14px 0 0;
+    max-width: 820px;
+    font-size: 18px;
+    line-height: 1.78;
+  }
+  .compact-list {
+    margin: 16px 0 0;
+    padding-left: 20px;
+    color: var(--muted);
+    line-height: 1.72;
+  }
+  .meta-row,
+  .hero-meta,
+  .signal-tags,
+  .filter-group,
+  .archive-meta,
+  .feed-links {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .meta-row { margin-top: 16px; }
+  .guide-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0 6px;
+  }
+  .guide-action {
+    align-items: center;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    display: inline-flex;
+    font-weight: 700;
+    min-height: 40px;
+    padding: 10px 14px;
+    text-decoration: none;
+  }
+  .guide-action.primary {
+    background: var(--text);
+    border-color: var(--text);
+    color: #fff;
+  }
+  .guide-action:focus,
+  .guide-action:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .guide-action.primary:focus,
+  .guide-action.primary:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .chip,
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 30px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(181, 200, 211, 0.16);
+    background: rgba(12, 22, 32, 0.88);
+    color: var(--muted);
+    font-size: 12px;
+    text-decoration: none;
+  }
+  .chip:hover { color: var(--ink); border-color: rgba(67, 209, 191, 0.36); }
+  .tag { color: var(--accent); background: var(--accent-soft); }
+  .tag.alt { color: var(--blue); background: rgba(143, 184, 255, 0.12); }
+  .tag.warm { color: var(--amber); background: rgba(233, 181, 111, 0.12); }
+  .tag.danger { color: var(--danger); background: rgba(240, 141, 141, 0.12); }
+  .stats-grid,
+  .signal-grid,
+  .archive-grid,
+  .summary-grid,
+  .comparison-grid {
+    display: grid;
+    gap: 12px;
+  }
+  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .summary-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .signal-grid { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .archive-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .comparison-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .stat,
+  .signal,
+  .article-card,
+  .archive-card,
+  .summary-card,
+  .topic-card,
+  .comparison-card,
+  .comparison-list,
+  .search-hit {
+    padding: 16px;
+    box-shadow: none;
+  }
+  .stat strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 28px;
+    line-height: 1;
+  }
+  .stat span { color: var(--muted); font-size: 13px; }
+  .signal h3,
+  .article-card h3,
+  .archive-card h3,
+  .summary-card h3,
+  .topic-card h3,
+  .comparison-card h3,
+  .comparison-list h3 {
+    margin: 8px 0 8px;
+    font-size: 17px;
+    line-height: 1.42;
+  }
+  .signal p,
+  .article-card p,
+  .archive-card p,
+  .summary-card p,
+  .topic-card p,
+  .comparison-card p,
+  .comparison-list p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.72;
+  }
+  .comparison-card dl {
+    display: grid;
+    gap: 8px;
+    margin: 12px 0 0;
+  }
+  .comparison-card dt { color: var(--accent); font-size: 13px; font-weight: 700; }
+  .comparison-card dd { margin: 0; color: var(--muted); line-height: 1.68; }
+  .comparison-card dd a,
+  .comparison-list li a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px dashed rgba(67, 209, 191, 0.45);
+  }
+  .comparison-card dd a:hover,
+  .comparison-list li a:hover { color: var(--accent); }
+  .comparison-list ul { margin: 10px 0 0; padding-left: 18px; color: var(--muted); line-height: 1.72; }
+  .article-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 188px;
+  }
+  .article-date {
+    margin: 0 0 10px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .article-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    min-height: 34px;
+    margin-top: 14px;
+    padding: 7px 13px;
+    border-radius: 999px;
+    border: 1px solid rgba(67, 209, 191, 0.34);
+    background: var(--accent-soft);
+    color: var(--ink);
+    font-size: 13px;
+    text-decoration: none;
+  }
+  .article-action:hover {
+    border-color: rgba(67, 209, 191, 0.64);
+    color: var(--accent);
+  }
+  .signal-footer,
+  .archive-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .signal a,
+  .article-card a,
+  .archive-card a,
+  .feed-links a {
+    text-decoration: none;
+  }
+  .signal a:hover,
+  .article-card a:hover,
+  .archive-card a:hover,
+  .feed-links a:hover {
+    color: var(--accent);
+  }
+  .search-shell { display: grid; gap: 14px; }
+  .search-shell input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--panel-soft);
+    color: var(--ink);
+    font: inherit;
+  }
+  .filter-search {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 0 10px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--panel-soft);
+    color: var(--ink);
+    font: inherit;
+  }
+  .search-results { display: grid; gap: 10px; }
+  .feed-links { margin-top: 14px; }
+  .archive-filters { display: grid; gap: 14px; margin-bottom: 16px; }
+  .filter-group button {
+    padding: 8px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    cursor: pointer;
+  }
+  .filter-group button.is-active,
+  .filter-group button:hover {
+    color: var(--ink);
+    border-color: rgba(67, 209, 191, 0.4);
+    background: var(--accent-soft);
+  }
+  .footer {
+    margin-top: 18px;
+    padding: 18px 0 6px;
+    color: var(--muted);
+    text-align: center;
+    font-size: 13px;
+  }
+  @media (max-width: 880px) {
+    .site-shell { padding: 0 14px 36px; }
+    .topbar { grid-template-columns: 1fr; gap: 10px; }
+    .nav-links { justify-content: flex-start; gap: 10px; }
+    .hero-meta { gap: 6px; }
+    .workbench { grid-template-columns: 1fr; }
+    .panel, .section { padding: 18px; }
+    .page-title { font-size: 28px; }
+    .lead { font-size: 16px; }
+    .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .signal-grid,
+    .archive-grid,
+    .summary-grid,
+    .comparison-grid { grid-template-columns: 1fr; }
+    .signal-footer,
+    .archive-footer {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
+  @media (max-width: 640px) {
+    .nav-links { gap: 8px; font-size: 13px; }
+    .chip,
+    .tag { min-height: 28px; padding: 4px 9px; }
+    .guide-actions { gap: 8px; }
+    .guide-action {
+      flex: 1 1 120px;
+      justify-content: center;
+      min-height: 38px;
+      padding: 9px 12px;
+    }
+    .hero-meta,
+    .meta-row,
+    .archive-meta,
+    .feed-links { gap: 6px; }
+    .archive-card,
+    .article-card,
+    .signal,
+    .summary-card,
+    .topic-card { padding: 14px; }
+  }
+  @media (max-width: 420px) {
+    .stats-grid { grid-template-columns: 1fr; }
+    .nav-links { gap: 8px; }
+  }
+</style>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="../../"><span class="brand-mark"></span><span>VS_AI</span></a>
+      <nav class="nav-links">
+        <a href="../">归档</a>
+        <a href="../../tracks/">赛道</a>
+        <a href="../../sources/">来源</a>
+        <a href="../../weekly/">周报</a>
+        <a href="../../special/">专题</a>
+        <a href="../../">首页</a>
+      </nav>
+    </header>
+
+    <section class="section">
+      <div class="eyebrow">2026.12.25</div>
+      <h1 class="section-title" style="font-size:34px;">本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。</h1>
+      <p class="subtle">重点关注：vLLM 项目 TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents</p>
+      <div class="archive-meta" style="margin-top:14px;">
+        <span class="tag alt">81 个主题</span>
+        <span class="tag warm">81 条原始信息</span>
+        <span class="tag">自动版</span>
+        <span class="tag">2026-12-25T11:11:40.899321+08:00</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">关键主线</h2>
+      <div class="summary-grid">
+        <article class="summary-card">
+  <h3>vLLM 项目</h3>
+  <p>vLLM 项目 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。</p>
+</article><article class="summary-card">
+  <h3>TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient</h3>
+  <p>TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。</p>
+</article><article class="summary-card">
+  <h3>Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents</h3>
+  <p>Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。</p>
+</article>
+      </div>
+    </section>
+
+<section class="section">
+      <h2 class="section-title">国内外对比</h2>
+      <div class="comparison-grid"><article class="comparison-list">
+  <h3>海外信号</h3>
+  <ul><li>
+  <strong><a href="./comparison/#comparison-embedded">英伟达嵌入式博客：嵌入式 方向信号</a></strong>
+  <span class="tag alt">嵌入式</span>
+  <p>&lt;img alt=&quot;&quot; class=&quot;webfeedsFeaturedVisual wp-post-image&quot; height=&quot;432&quot; src=&quot;https://developer-blogs.nvidia.com/wp-content/uploads/2026/09/image5-6-768x432.png&quot; style=&quot;display: block; margin-bottom: 5px; clear: both;&quot; title=&quot;image5&quot; width=&quot;768&quot; /&gt;AI agents are moving from cloud data centers to vehicles, robots, and other edge devices. Unlike a chatbot that answers a single prompt, an agent works through...</p>
+</li><li>
+  <strong><a href="./comparison/#comparison-compute-infra">arm-news：算力基础设施 方向信号</a></strong>
+  <span class="tag alt">算力基础设施</span>
+  <p>&lt;p&gt;Arm-based Google Axion host processors​​ extend their role across Google’s TPU ​​​portfolio to deliver the high performance and energy efficiency required for demanding AI workloads.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://newsroom.arm.com/news/google-expands-AI 基础设施structure-on-arm-with-tpu-8i-max&quot;&gt;Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max&lt;/a&gt; appeared first on &lt;a href=&quot;https://newsroom.arm.com&quot;&gt;Arm Newsroom&lt;/a&gt;.&lt;/p&gt;</p>
+</li><li>
+  <strong><a href="./comparison/#comparison-compute-infra">arm-news：算力基础设施 方向信号</a></strong>
+  <span class="tag alt">算力基础设施</span>
+  <p>&lt;p&gt;Arm&#x27;s device expertise and broad ecosystem advance the Model Hardware Standard (MHS) ahead of open source, enabling developers to securely connect AI agents to physical systems across cloud, robotics and industrial environments.&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard&quot;&gt;Arm and Anthropic join forces to connect AI agents to the physical world&lt;/a&gt; appeared first on &lt;a href=&quot;https://newsroom.arm.com&quot;&gt;Arm Newsroom&lt;/a&gt;.&lt;/p&gt;</p>
+</li></ul>
+</article><article class="comparison-list">
+  <h3><span class="tag danger">覆盖缺口</span></h3>
+  <ul><li><a href="./comparison/#gap-compute-infra">算力基础设施：仅看到海外信号，还需要补齐国内来源。</a> <span class="tag danger">需补国内来源</span></li><li><a href="./comparison/#gap-embedded">嵌入式：仅看到海外信号，还需要补齐国内来源。</a> <span class="tag danger">需补国内来源</span></li><li><a href="./comparison/#gap-frontier-ai">前沿 AI：仅看到海外信号，还需要补齐国内来源。</a> <span class="tag danger">需补国内来源</span></li></ul>
+</article><article class="comparison-list">
+  <h3><span class="tag warm">观察点</span></h3>
+  <ul><li>优先补齐单侧覆盖赛道的对侧来源，再做趋势判断。</li></ul>
+</article></div>
+      <div class="feed-links" style="margin-top:16px;"><a class="chip" href="./comparison/">查看对比明细</a></div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">深度解读</h2>
+      <div class="summary-grid">
+        <article class="topic-card">
+  <h3>vLLM 项目</h3>
+  <p>vLLM 项目 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。</p>
+  <div class="archive-meta" style="margin-top:12px;">
+    <span class="tag alt">AI/智能体</span>
+    <span class="tag warm">low</span>
+  </div>
+</article><article class="topic-card">
+  <h3>TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient</h3>
+  <p>TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。</p>
+  <div class="archive-meta" style="margin-top:12px;">
+    <span class="tag alt">AI/智能体</span>
+    <span class="tag warm">low</span>
+  </div>
+</article><article class="topic-card">
+  <h3>Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents</h3>
+  <p>Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。</p>
+  <div class="archive-meta" style="margin-top:12px;">
+    <span class="tag alt">AI/智能体</span>
+    <span class="tag warm">low</span>
+  </div>
+</article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">全部信号</h2>
+      <div class="signal-grid">
+        <article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">developer.nvidia.com</span><span class="tag">AI Agent</span><span class="tag">AI Inference</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/1/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>vLLM 项目</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span><span class="tag">amd</span><span class="tag">blackwell</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/2/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Firecracker vs. GVisor for AI Agent Sandboxes</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">e2b.dev</span><span class="tag">Hacker News</span><span class="tag">trending</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/3/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">微软</span><span class="tag">研究博客</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/4/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">微软</span><span class="tag">研究博客</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/5/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Formally verifying agent-written full-stack web apps with PDD Kit</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">微软</span><span class="tag">研究博客</span><span class="tag">AI/智能体</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/6/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">arXiv</span><span class="tag">AI 论文</span><span class="tag">cs.CL</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/7/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">arXiv</span><span class="tag">AI/智能体</span><span class="tag">AI 论文</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/8/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">arXiv</span><span class="tag">AI 论文</span><span class="tag">cs.CY</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/9/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">arXiv</span><span class="tag">AI 论文</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/10/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Calibrated Refusal Optimization for Multimodal Tool-Use Agents</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">arXiv</span><span class="tag">AI 论文</span><span class="tag">cs.CV</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/11/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Authorization-Preserving Context for AI Agents</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">arXiv</span><span class="tag">AI 论文</span><span class="tag">cs.CR</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/12/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Arm and Anthropic join forces to connect AI agents to the physical world</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">newsroom.arm.com</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/13/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Microsoft Azure Cobalt 200 VMs reach general availability, bringing Arm-powered performance to cloud and agentic AI workloads</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">newsroom.arm.com</span><span class="tag">AI × 电子</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/14/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">newsroom.arm.com</span><span class="tag">AI × 电子</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/15/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Arm expands Arm Flexible Access and Arm Total Access portfolios with new Arm Cortex-M42 to accelerate edge AI innovation</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">newsroom.arm.com</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/16/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>STM32N6: la nostra NPU proprietaria nel più potente STM32, per inaugurare una nuova era del computing</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">blog.st.com</span><span class="tag">Edge AI</span><span class="tag">Prodotti e tecnologia</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/17/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/18/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/19/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Adding segmentation and text-free pointing to vLLM for Molmo 3</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/20/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">arXiv</span><span class="tag">AI 论文</span><span class="tag">cs.CV</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/21/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>ollama/ollama</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span><span class="tag">deepseek</span><span class="tag">gemma</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/22/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>langchain-ai/langgraph</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span><span class="tag">agents</span><span class="tag">ai</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/23/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>tenstorrent/tt-metal</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">GitHub</span><span class="tag">accelerator</span><span class="tag">ai</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/24/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>alibaba/MNN</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">GitHub</span><span class="tag">AI/智能体</span><span class="tag">arm</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/25/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>pytorch/executorch</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">GitHub</span><span class="tag">AI/智能体</span><span class="tag">deep-learning</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/26/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>nxp-appcodehub/dm-eiq-genai-flow-demonstrator</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/27/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>openai/swarm</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/28/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>mem0ai/mem0</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span><span class="tag">agentic-memory</span><span class="tag">agentic-memory-system</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/29/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>anthropics/claude-cookbooks</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/30/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>NVIDIA/TensorRT</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span><span class="tag">deep-learning</span><span class="tag">gpu-acceleration</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/31/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>onnx/onnx</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span><span class="tag">ai</span><span class="tag">artificial-intelligence</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/32/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>jax-ml/jax</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span><span class="tag">jax</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/33/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Open-source AI backers are organizing for a Washington fight</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">semafor.com</span><span class="tag">Hacker News</span><span class="tag">hot</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/34/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Jensen Huang says Nvidia will now be a frontier AI model company</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">vectorwire.ai</span><span class="tag">Hacker News</span><span class="tag">hot</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/35/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Getting Started with Open Models</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">gist.github.com</span><span class="tag">Hacker News</span><span class="tag">hot</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/36/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Neutrino-2: Frontier 26B Reasoning in 4.8 GB</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">fermionresearch.com</span><span class="tag">Hacker News</span><span class="tag">hot</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/37/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Dutch court orders Meta to halt sales of smart glasses in the Netherlands</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">reuters.com</span><span class="tag">Hacker News</span><span class="tag">hot</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/38/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">GitHub</span><span class="tag">Hacker News</span><span class="tag">trending</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/39/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">jeffgeerling.com</span><span class="tag">Hacker News</span><span class="tag">trending</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/40/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>New Inkling Interaction Model</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">thinkingmachines.ai</span><span class="tag">Hacker News</span><span class="tag">trending</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/41/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">rewirenewsgroup.com</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/42/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Rust 1.101</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">blog.rust-lang.org</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/43/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Using GitHub from IPv6-only hosts</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">bitblueten.de</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/44/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>A full 0-click AirDrop chain from a TLS bug</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">calif.io</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/45/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>The IBM mainframe: How it runs and why it survives (2023)</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">arstechnica.com</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/46/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Community Sans: an average of crowdsourced handwriting</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">communitysans.com</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/47/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>White-tailed deer glow under UV light, generating photoluminescence</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">news.uga.edu</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/48/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Gorilla Arm Syndrome (2022)</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">tiller.fyi</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/49/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>He Waited Nine Years in Prison for His Lawyer to File a Single Brief</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">propublica.org</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/50/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Nvidia appoints interim crisis team for the next time something goes Huang</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">theregister.com</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/51/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Meta&#x27;s legal exposure for spammy ads isn&#x27;t going away quickly</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">blog.ericgoldman.org</span><span class="tag">Hacker News</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/52/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Animating worlds</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">openai.com</span><span class="tag">Research</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/53/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>A Sonnet for Another Machine</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">openai.com</span><span class="tag">Safety and Alignment</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/54/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">openai.com</span><span class="tag">Product</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/55/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>An update on OpenAI’s approach to safety cases</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">openai.com</span><span class="tag">Safety and Alignment</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/56/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Opening an OpenAI Office in Canada</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">openai.com</span><span class="tag">Company</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/57/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Introducing OpenAI Voyager</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">openai.com</span><span class="tag">Release</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/58/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>GPT-Ada helps physicists make progress on decades-old problems</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">openai.com</span><span class="tag">Science</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/59/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>The next generation of game development</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">openai.com</span><span class="tag">Publication</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/60/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">about.fb.com</span><span class="tag">AI</span><span class="tag">AI Glasses</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/61/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">about.fb.com</span><span class="tag">AI</span><span class="tag">Meta</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/62/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Small model edits can remove AI refusal behavior, but a training-based defense persists</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">微软</span><span class="tag">研究博客</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/63/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Research Shaping the Future of AI: Microsoft at NeurIPS 2026</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">微软</span><span class="tag">研究博客</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/64/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Forgotten, or just hidden? Stress testing how AI models unlearn</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">微软</span><span class="tag">研究博客</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/65/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Manushya-7B: Full-Duplex Spoken Dialogue in Hindi</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">arXiv</span><span class="tag">AI/智能体</span><span class="tag">AI 论文</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/66/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>ORIGIN-0: Embracing Action-Centric Physical AI Pretraining</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">arXiv</span><span class="tag">AI/智能体</span><span class="tag">AI 论文</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/67/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">arXiv</span><span class="tag">AI 论文</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/68/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>AWS expands Arm-based Graviton5 portfolio with new high-frequency variant</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">newsroom.arm.com</span><span class="tag">AI × 电子</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/69/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Arm CEO Rene Haas affirms long-term commitment to lead company’s next phase of growth</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">newsroom.arm.com</span><span class="tag">AI × 电子</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/70/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Build Your Next AI Project Using Open Models on NVIDIA Jetson</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">developer.nvidia.com</span><span class="tag">AI Agent</span><span class="tag">Agent Skill</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/71/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI × 电子</span><span class="tag">developer.nvidia.com</span><span class="tag">AI Inference</span><span class="tag">Computer Vision / Video Analytics</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/72/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/73/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/74/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/75/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>SmolSwarm: learning to collaborate through self-distillation</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/76/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Hugging Face Memo Series</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/77/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>tokenizers v1.0.0: Faster. Correct. Everywhere.</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/78/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/79/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Building Robust and Domain-Adapted Tabular Foundation Models</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/80/">阅读文章</a>
+</article><article class="article-card">
+  <p class="article-date">2026.12.25</p>
+  <h3>Introducing Diffusers.js: local image, video and music generation in your browser</h3>
+  <div class="archive-meta" style="margin-top:12px;"><span class="tag">AI/智能体</span><span class="tag">huggingface.co</span></div>
+  <a class="article-action" href="../../archives/2026-12-25/signals/81/">阅读文章</a>
+</article>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
