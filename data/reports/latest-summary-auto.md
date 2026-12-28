@@ -1,19 +1,19 @@
 # 自动情报快报
 
-生成时间：2026-12-27T10:38:25.384741+08:00
+生成时间：2026-12-28T10:55:26.360457+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 重点关注：Abandonment of safe medical advice by LLMs under patient resistance
-- zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0
+- 重点关注：Formally verifying agent-written full-stack web apps with PDD Kit
 - vllm-project/vllm
+- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
 
 ## 关键洞察
-- Abandonment of safe medical advice by LLMs under patient resistance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Formally verifying agent-written full-stack web apps with PDD Kit 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -41,45 +41,31 @@
 - 优先补齐单侧覆盖赛道的对侧来源，再做趋势判断。
 
 ## 重点主线
-- Abandonment of safe medical advice by LLMs under patient resistance：Abandonment of safe medical advice by LLMs under patient resistance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0：zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- Formally verifying agent-written full-stack web apps with PDD Kit：Formally verifying agent-written full-stack web apps with PDD Kit 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - vllm-project/vllm：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
-- vllm-project/vllm：verified / low / 已持续 260 天 / 1 source(s) | repo | 5 related context
-- ollama/ollama：rising / low / 已持续 260 天 / 1 source(s) | repo | 5 related context
-- langchain-ai/langgraph：rising / low / 已持续 260 天 / 1 source(s) | repo | 5 related context
-- pytorch/executorch：rising / low / 已持续 260 天 / 1 source(s) | repo | 5 related context
-- tenstorrent/tt-metal：rising / low / 已持续 260 天 / 1 source(s) | repo | 5 related context
+- vllm-project/vllm：verified / low / 已持续 261 天 / 1 source(s) | repo | 5 related context
+- langchain-ai/langgraph：rising / low / 已持续 261 天 / 1 source(s) | repo | 5 related context
+- ollama/ollama：rising / low / 已持续 261 天 / 1 source(s) | repo | 5 related context
+- alibaba/MNN：rising / low / 已持续 261 天 / 1 source(s) | repo | 5 related context
+- pytorch/executorch：rising / low / 已持续 261 天 / 1 source(s) | repo | 5 related context
 
 ## 重点主题分析
-### Abandonment of safe medical advice by LLMs under patient resistance
-- 主领域：ai-llm-agent
+### Formally verifying agent-written full-stack web apps with PDD Kit
+- 主领域：ai-x-electronics
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Abandonment of safe medical advice by LLMs under patient resistance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：Formally verifying agent-written full-stack web apps with PDD Kit 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
-- 生命周期：new
+- 生命周期：rising
 - 风险等级：medium
-- 交叉印证：1 source(s) | community | 5 direct support
-- 链接：https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F
+- 交叉印证：1 source(s) | official | 5 direct support
+- 链接：https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/
 
-- 佐证：official | Researchers Are Using Meta’s Open-Weight AI Models to Transform Medicine | https://about.fb.com/news/2026/11/researchers-using-meta-open-weight-ai-models-medical-breakthroughs/
-- 佐证：paper | At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases | https://arxiv.org/abs/2612.41423v1
-- 佐证：paper | Rethinking Probability-Based Reinforcement Learning From Posterior Concentration | https://arxiv.org/abs/2610.01458v5
-
-### zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：new
-- 风险等级：medium
-- 交叉印证：1 source(s) | community | 4 direct support | 1 related context
-- 链接：https://github.com/MuhammadSadiyev/zllm
-
-- 佐证：repo | alibaba/MNN | https://github.com/alibaba/MNN
-- 佐证：repo | jax-ml/jax | https://github.com/jax-ml/jax
-- 佐证：repo | vllm-project/vllm | https://github.com/vllm-project/vllm
+- 佐证：official | Forgotten, or just hidden? Stress testing how AI models unlearn | https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/
+- 佐证：official | Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents | https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/
+- 佐证：official | Research Shaping the Future of AI: Microsoft at NeurIPS 2026 | https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/
 
 ### vllm-project/vllm
 - 主领域：ai-llm-agent
@@ -91,8 +77,22 @@
 - 交叉印证：1 source(s) | repo | 5 related context
 - 链接：https://github.com/vllm-project/vllm
 
+### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：rising
+- 风险等级：medium
+- 交叉印证：1 source(s) | official | 5 direct support
+- 链接：https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor/
+
+- 佐证：official | Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA | https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/
+- 佐证：official | Build Your Next AI Project Using Open Models on NVIDIA Jetson | https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
+- 佐证：official | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
+
 ## 短期推演
-- 观察：Abandonment of safe medical advice by LLMs under patient resistance 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
+- 观察：Formally verifying agent-written full-stack web apps with PDD Kit 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
 - 结论：本轮预测阶段已回退（无AI分析），结论基于规则模式匹配。启用 DeepSeek API 可获得更精准预测。
 
 ## 局限性
