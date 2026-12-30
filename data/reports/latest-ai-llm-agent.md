@@ -1,17 +1,17 @@
 # AI / 大模型 / Agent
 
-生成时间：2026-12-30T11:36:34.041953+08:00
+生成时间：2026-12-30T11:44:21.766144+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 本领域当前命中 153 个主题。
+- 本领域当前命中 68 个主题。
 
 ## 关键洞察
-- LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
@@ -33,27 +33,13 @@
 - 暂无
 
 ## 重点主线
-- LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance：LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance：LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
 - 暂无
 
 ## 重点主题分析
-### LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：new
-- 风险等级：medium
-- 交叉印证：1 source(s) | paper | 5 direct support
-- 链接：https://arxiv.org/abs/2603.00200v2
-
-- 佐证：paper | Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation | https://arxiv.org/abs/2612.46439v1
-- 佐证：paper | The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives | https://arxiv.org/abs/2612.46421v1
-- 佐证：paper | webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction? | https://arxiv.org/abs/2612.44359v2
-
 ### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
@@ -68,18 +54,32 @@
 - 佐证：official | Build Your Next AI Project Using Open Models on NVIDIA Jetson | https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
 - 佐证：official | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 
-### Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX
+### LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 核心洞察：LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - 置信度：low
 - 生命周期：new
 - 风险等级：medium
-- 交叉印证：1 source(s) | community | 5 related context
-- 链接：https://github.com/colombo-77/trapman
+- 交叉印证：1 source(s) | paper | 5 direct support
+- 链接：https://arxiv.org/abs/2603.00200v2
+
+- 佐证：paper | Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation | https://arxiv.org/abs/2612.46439v1
+- 佐证：paper | The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives | https://arxiv.org/abs/2612.46421v1
+- 佐证：paper | webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction? | https://arxiv.org/abs/2612.44359v2
+
+### vllm-project/vllm
+- 主领域：ai-llm-agent
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：verified
+- 风险等级：low
+- 交叉印证：1 source(s) | repo | 5 related context
+- 链接：https://github.com/vllm-project/vllm
 
 ## 短期推演
-- 观察：LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
+- 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
 - 结论：本轮预测阶段已回退（无AI分析），结论基于规则模式匹配。启用 DeepSeek API 可获得更精准预测。
 
 ## 局限性
