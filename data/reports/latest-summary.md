@@ -1,58 +1,76 @@
 # 自动情报快报
 
-生成时间：2026-12-30T11:44:21.766144+08:00
+生成时间：2026-12-31T11:46:54.258010+08:00
 
 ## 一句话判断
 本轮采集到 6 个主题，覆盖 0 个信息源（0高置信/0中置信）。
 
 ## 执行摘要
-- 重点关注：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
-- LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance
+- 重点关注：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
+- TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
 - vllm-project/vllm
 
 ## 关键洞察
+- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 国内外对比
 ### 国内高亮信号
-- 暂无
+- embedded：Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone（来源：espressif-blog）
+- embedded：瑞芯微 × 面壁智能：完成 MiniCPM5 2B Day 0 原生适配，加速端侧 Agent 产业落地！（来源：rockchip-news）
+- embedded：瑞芯微机器人智能巡检方案｜端侧Agent与自主导航，构建巡检新范式！（来源：rockchip-news）
+- frontier-ai：Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay（来源：zhipu-news）
+- frontier-ai：GLM-PC 基座模型，CogAgent-9B 开源（来源：zhipu-news）
 
 ### 海外高亮信号
 - embedded：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor（来源：nvidia-embedded）
-- frontier-ai：Beyond Outcomes: Dual-View Relational Learning for Efficient Agent Benchmarking（来源：arxiv-cs-ai）
-- frontier-ai：LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance（来源：arxiv-cs-ai）
+- embedded：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster（来源：renesas-blog）
 - compute-infra：Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max（来源：arm-news）
 - compute-infra：Arm and Anthropic join forces to connect AI agents to the physical world（来源：arm-news）
+- compute-infra：Arm expands Arm Flexible Access and Arm Total Access portfolios with new Arm Cortex-M42 to accelerate edge AI innovation（来源：arm-news）
 
 ### 赛道快照
-- 暂无
+- compute-infra：国内 RISC-V+TPU双擎驱动，推动产业应用｜算能亮相2026 RISC-V产业发展大会；海外 Accelerating the agentic era: How Arm and ​​Google​ Cloud co-design​ infrastructure for TPU 8i Max。
+- embedded：国内 Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
+- frontier-ai：国内 Agent 新进展：跨 app、跨设备、更多玩法｜智谱 Agent OpenDay；海外 AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI。
 
 ### 同轨对照
-- 暂无
+- embedded：国内 Give an agent a phone: ESP32-S3 as AirPlay eyes and USB HID hands on a stock iPhone；海外 TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor。
 
 ### 覆盖缺口
-- compute-infra：仅看到海外信号，需补齐国内来源。
-- embedded：仅看到海外信号，需补齐国内来源。
-- frontier-ai：仅看到海外信号，需补齐国内来源。
+- 暂无
 
 ### 观察点
-- 优先补齐单侧覆盖赛道的对侧来源，再做趋势判断。
+- 继续跟踪 embedded 的国内外同轨发布、生态采用与真实交付反馈。
 
 ## 重点主线
+- Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance：LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 - vllm-project/vllm：vllm-project/vllm 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
 
 ## 跨日主线记忆
-- vllm-project/vllm：verified / low / 已持续 263 天 / 1 source(s) | repo | 5 related context
-- ollama/ollama：rising / low / 已持续 263 天 / 1 source(s) | repo | 5 related context
-- langchain-ai/langgraph：rising / low / 已持续 263 天 / 1 source(s) | repo | 5 related context
-- pytorch/executorch：rising / low / 已持续 263 天 / 1 source(s) | repo | 5 related context
-- tenstorrent/tt-metal：rising / low / 已持续 263 天 / 1 source(s) | repo | 5 related context
+- vllm-project/vllm：verified / low / 已持续 264 天 / 1 source(s) | repo | 5 related context
+- ollama/ollama：rising / low / 已持续 264 天 / 1 source(s) | repo | 5 related context
+- langchain-ai/langgraph：rising / low / 已持续 264 天 / 1 source(s) | repo | 5 related context
+- tenstorrent/tt-metal：rising / low / 已持续 264 天 / 1 source(s) | repo | 5 related context
+- pytorch/executorch：rising / low / 已持续 264 天 / 1 source(s) | repo | 5 related context
 
 ## 重点主题分析
+### Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster
+- 主领域：ai-x-electronics
+- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
+- 核心洞察：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
+- 置信度：low
+- 生命周期：rising
+- 风险等级：medium
+- 交叉印证：1 source(s) | official | 5 direct support
+- 链接：https://www.renesas.com/en/blogs/collaboration-deployment-how-renesas-and-canonical-help-you-ship-secure-edge-ai-faster
+
+- 佐证：official | How Achieve More Power Less Space GAN | https://www.renesas.com/en/blogs/how-achieve-more-power-less-space-gan
+- 佐证：official | How Knowledge Distillation Brings AI Industrial Edge Devices | https://www.renesas.com/en/blogs/how-knowledge-distillation-brings-ai-industrial-edge-devices
+- 佐证：official | How Simplify Complex Industrial Equipment Design | https://www.renesas.com/en/blogs/how-simplify-complex-industrial-equipment-design
+
 ### TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
@@ -67,20 +85,6 @@
 - 佐证：official | Build Your Next AI Project Using Open Models on NVIDIA Jetson | https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/
 - 佐证：official | From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano | https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 
-### LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance
-- 主领域：ai-llm-agent
-- 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
-- 核心洞察：LiaisonAgent: An Multi-Agent Framework for Autonomous Risk Investigation and Governance 已在 1 个来源中出现，共 1 条相关信息。当前仍需更深入的证据核验与 AI 辅助分析。
-- 置信度：low
-- 生命周期：new
-- 风险等级：medium
-- 交叉印证：1 source(s) | paper | 5 direct support
-- 链接：https://arxiv.org/abs/2603.00200v2
-
-- 佐证：paper | Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation | https://arxiv.org/abs/2612.46439v1
-- 佐证：paper | The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives | https://arxiv.org/abs/2612.46421v1
-- 佐证：paper | webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction? | https://arxiv.org/abs/2612.44359v2
-
 ### vllm-project/vllm
 - 主领域：ai-llm-agent
 - 主要矛盾：信号可见度 vs 证据深度（证据=1，来源=1）
@@ -92,7 +96,7 @@
 - 链接：https://github.com/vllm-project/vllm
 
 ## 短期推演
-- 观察：TensorRT Edge-LLM Completes the MLPerf Edge Agentic Benchmark 6.4x Faster on Jetson AGX Thor 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
+- 观察：Collaboration Deployment How Renesas And Canonical Help You Ship Secure Edge AI Faster 等主题将在未来数天内继续出现在多个信息源中，建议保持监控并关注官方后续发布。
 - 结论：本轮预测阶段已回退（无AI分析），结论基于规则模式匹配。启用 DeepSeek API 可获得更精准预测。
 
 ## 局限性
